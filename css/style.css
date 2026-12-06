@@ -1,8 +1,14 @@
 body{
     color: #FFF;
-    background-color: green;
+    background-image:url(../img/chungus.png) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #FFF;
 }
 
 strong{
-    color: #000;
+    color: red;
+}
+a {
+    
 }
