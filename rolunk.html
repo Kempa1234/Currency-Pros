@@ -5,25 +5,105 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CurrencyPros</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
     <header>
-        <h1><strong>C</strong>urrency <strong>P</strong>ros</h1>
+        <div class="container">
+            <div class="d-flex justify-content-between align-middle">
+                <div class="align-middle">
+                    <h2 class="m-0 mt-2"><span class="bg-warning rounded-3 px-1 me-2"><i
+                                class="bi bi-currency-bitcoin"></i></span>Currency Pros </h2>
+                </div>
+                <nav class="navbar navbar-expand-lg bg-body-tertiary fs-5">
+                    <div class="container-fluid">
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+                            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                                <li class="nav-item">
+                                    <a class="nav-link " aria-current="page" href="index.html">Főoldal</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link " href="valutaAtvaltas.html">Átváltás</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="cpcValuta.html">CPC COIN</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="valutaMaker.html">Saját coin</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link active" href="rolunk.html   ">Rólunk</a>
+                                </li>
+
+                            </ul>
+                        </div>
+                    </div>
+            </div>
+            </nav>
+        </div>
     </header>
 
     <main>
-        <section>
+        <h1 class="text-center">Rólunk</h1>
+        <h2 class="text-center">Kik vagyunk mi?</h2>
+        <div class="container">
+            <section class="fohatter1 p-4">
+                <div class="d-flex align-middle">
+                    <div class="align-middle">
+                        <p class="text-white foszoveg">Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                            molestiae laudantium,
+                            praesentium ipsa molestias quasi! Officia, molestiae a temporibus ipsa eum porro. Lorem
+                            ipsum
+                            dolor sit amet consectetur, adipisicing elit. Ipsum dolorum, voluptate, nemo necessitatibus
+                            deserunt porro expedita quibusdam commodi rerum ex molestias quod nostrum autem accusantium
+                            animi asperiores in? Voluptate, impedit.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea non nisi praesentium maxime,
+                            esse ullam veritatis deleniti! Explicabo architecto animi quasi sapiente pariatur in ipsa
+                            magnam autem, alias laborum ea.</p>
 
-        </section>
+                    </div>
+                </div>
+            </section>
+            <section class="fohatter2 py-5 ">
+                <div class="d-flex justify-content-around">
+                    <div class="card" style="width: 18rem;">
+                        <img src="img/fatass.jpg" class="card-img-top col-lg-4" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Kempa "Csöves" Róbert</h5>
+                            <p class="card-text">Vezérigazgató</p>
+                        </div>
+                    </div>
+
+                    <div class="card" style="width: 18rem;">
+                        <img src="img/martonfeet.jpg" class="card-img-top col-lg-4" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Marton Gergő</h5>
+                            <p class="card-text">professional armpit sniffer</p>
+                        </div>
+                    </div>
+
+
+                </div>
+            </section>
+            <section class="fohatter3">
+                <div class="container w-75">
+                    <canvas id="coinChart" class="rolunkchart"></canvas>
+                </div>
+            </section>
     </main>
 
     <footer>
         <p>SEMELYIK jog sincs fenntartva, HAPPY GAMBLING!!!!</p>
     </footer>
-
-    <script></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/rolunk.js"></script>
 </body>
 
 </html>
