@@ -10,19 +10,22 @@ async function atvalto() {
         name = data.rates[kivalasztott].name;
         unit = data.rates[kivalasztott].unit;
         value = data.rates[kivalasztott].value;
-        type = data.rates[kivalasztott].type;
         document.querySelector(".nev"+index).innerHTML = name;
         document.querySelector(".unit"+index).innerHTML = "Unit: " + unit;
         document.querySelector(".ertek"+index).innerHTML = "Értéke: " + value;
-        document.querySelector(".fajta"+index).innerHTML = "Fajta: " + type;
+        }
+
+        var response = await fetch("https://api.infojegyzet.hu/valuta/");
+        var data = await response.json();
+        for (let index = 1; index <= 2; index++){
+            var kivalasztott = document.querySelector(".kivalasztott" + index).value;
+            
         }
 
     } catch (error) {
         alert(error);
     }
 }
-
-
 
 for (let index = 0; index < currency.length; index++) {
 
@@ -35,4 +38,3 @@ document.querySelector(".atvaltas").addEventListener("click", () => {
         atvalto()
 
 })
-
