@@ -53,7 +53,7 @@ header{
     width: 20%;
 }
 
-.fohatter1, .fohatter2, .fohatter3, .indexfohbatter2 {
+.fohatter1, .fohatter2, .fohatter3, .indexfohbatter2,.foatvaltasok {
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
 }
 
@@ -69,4 +69,7 @@ h1 {
 }
 h2 {
     padding-bottom: 20px;
+}
+.card {
+    width: 500spx;
 }
