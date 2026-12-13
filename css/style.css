@@ -21,7 +21,7 @@ header{
 
 }
 
-.fohatter1{
+.fohatter1, .foatvaltasok{
     background-color: #040720 ;
     border-top-left-radius: 20px;
     border-top-right-radius: 20px;
@@ -30,12 +30,16 @@ header{
     background-color: #14172b;
 }
 .fohatter3{
-    background-color: #060c33;
+    background-color: #040720 ;
     padding: 30px;
+    
 }
-.indexfohbatter2{
+.indexfohbatter2, .fohatter3{
     border-bottom-right-radius: 20px;
     border-bottom-left-radius: 20px;
+}
+.foatvaltasok{
+    border-radius: 20px;
 }
 .fokep{
     width:35%;
@@ -49,7 +53,7 @@ header{
     width: 20%;
 }
 
-.fohatter1, .fohatter2, .fohatter3 {
+.fohatter1, .fohatter2, .fohatter3, .indexfohbatter2 {
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
 }
 
@@ -57,7 +61,7 @@ header{
     border: 2px solid #3a3f6b;
 }
 .rolunkchart{
-    background-color: #040720;
+    background-color: #efefef;
     padding: 30px;
 }
 h1 {
