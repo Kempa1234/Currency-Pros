@@ -38,3 +38,4 @@ document.querySelector(".atvaltas").addEventListener("click", () => {
         atvalto()
 
 })
+
