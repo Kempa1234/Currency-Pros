@@ -1,16 +1,5 @@
 @import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css");
 
-footer {
-    display: flex;
-    justify-content: space-around;
-    background-color: #333;
-    color: #fff;
-    position: absolute;
-    bottom: 0;
-    width: 100%;
-    height: 50px;
-    position: relative;
-}
 .hello {
     width: 100%;
     background-repeat: no-repeat;
@@ -37,13 +26,16 @@ header{
     border-top-left-radius: 20px;
     border-top-right-radius: 20px;
 }
-.fohatter2{
+.fohatter2, .indexfohbatter2{
     background-color: #14172b;
 }
 .fohatter3{
     background-color: #060c33;
     padding: 30px;
-
+}
+.indexfohbatter2{
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
 }
 .fokep{
     width:35%;
@@ -57,7 +49,7 @@ header{
     width: 20%;
 }
 
-.fohatter1, .fohatter2 {
+.fohatter1, .fohatter2, .fohatter3 {
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
 }
 
@@ -67,4 +59,10 @@ header{
 .rolunkchart{
     background-color: #040720;
     padding: 30px;
+}
+h1 {
+    padding: 20px;
+}
+h2 {
+    padding-bottom: 20px;
 }
